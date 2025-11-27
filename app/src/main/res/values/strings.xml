@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">设置终端</string>
+    <string name="LTE_FW">4G发送频率</string>
+    <string name="BD_FW">北三发送频率</string>
+    <string name="WIFI_FW">wifi发送频率</string>
+    <string name="LTE_ADDRESS">4G服务器地址</string>
+    <string name="LTE_ADDRESS_PORT">4G服务器端口</string>
+    <string name="Loac">区域</string>
+    <string name="Loac1">手动模式</string>
+    <string name="Loac2">自动模式</string>
+    <string name="LoacAll">全球</string>
+    <string name="MODEL">模式</string>
+    <string name="MODEL1">北斗短信</string>
+    <string name="MODEL2">位置上报</string>
+    <string name="WIFI_ADDRESS">wifi服务器地址</string>
+    <string name="WIFI_ADDRESS_PORT">wifi服务器端口</string>
+    <string name="BEIDOU_ID">北三目的ID</string>
+    <string name="CLIENT_ID">终端ID</string>
+    <string name="PWD">加密</string>
+    <string name="PWDNO">不加密</string>
+    <string name="PWDMY">密钥</string>
+    <string name="open4G">打开4G</string>
+    <string name="close4G">关闭4G</string>
+    <string name="openBD">打开北斗</string>
+    <string name="closeBD">关闭北斗</string>
+    <string name="open4GLTE">打开4G数据</string>
+    <string name="close4GLTE">关闭4G数据</string>
+
+    <string name="mqtt_userName">username</string>
+    <string name="mqtt_password">password</string>
+    <string name="mqtt_clientID">clientID</string>
+    <string name="mqtt_subscribe">subscribe</string>
+    <string name="mqtt_pushtopic">pushtopic</string>
+    <string name="mqtt_flag">定位上报flag</string>
+    <string name="mqtt_flag1">WGS84</string>
+    <string name="mqtt_flag2">GNSS</string>
+
+    <string name="ONOFFLTE">4G模块</string>
+    <string name="ONOFFLTEDTA">4G数据</string>
+    <string name="ONOFFBD">北斗模块</string>
+</resources>
